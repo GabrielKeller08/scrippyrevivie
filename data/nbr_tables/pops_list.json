@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source": "ABNT NBR 10004:2024",
+    "description": "Lista de Poluentes Orgânicos Persistentes (POPs)",
+    "last_updated": "2024-05-16",
+    "version": "1.0",
+    "reference": "Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes"
+  },
+  "pops_substances": [
+    {
+      "id": "PCB",
+      "name": "Bifenilos Policlorados",
+      "iupac_name": "Polychlorinated Biphenyls",
+      "cas_number": "1336-36-3",
+      "hazard_level": "Extremely High",
+      "regulatory_notes": "Eliminação total obrigatória"
+    },
+    {
+      "id": "DDT",
+      "name": "Dicloro-Difenil-Tricloroetano",
+      "iupac_name": "1,1,1-Trichloro-2,2-bis(4-chlorophenyl)ethane",
+      "cas_number": "50-29-3",
+      "hazard_level": "Extremely High",
+      "regulatory_notes": "Banido desde 2000 em muitos países"
+    },
+    {
+      "id": "Lindano",
+      "name": "Hexaclorociclohexano (isômero gama)",
+      "iupac_name": "gamma-1,2,3,4,5,6-Hexachlorocyclohexane",
+      "cas_number": "58-89-9",
+      "hazard_level": "High",
+      "regulatory_notes": "Uso restrito a programas de saúde pública"
+    },
+    {
+      "id": "HCB",
+      "name": "Hexaclorobenzeno",
+      "iupac_name": "Hexachlorobenzene",
+      "cas_number": "118-74-1",
+      "hazard_level": "High",
+      "regulatory_notes": "Banido como pesticida"
+    },
+    {
+      "id": "PBDE",
+      "name": "Éteres Difenil Polibroados",
+      "iupac_name": "Polybrominated Diphenyl Ethers",
+      "cas_number": "Multiple",
+      "hazard_level": "High",
+      "regulatory_notes": "Fase-out em curso"
+    }
+  ]
+}

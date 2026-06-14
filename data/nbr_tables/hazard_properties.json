@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "source": "ABNT NBR 10004:2024",
+    "description": "Propriedades de Periculosidade - Classe I (Resíduos Perigosos)",
+    "last_updated": "2024-05-16",
+    "version": "1.0"
+  },
+  "hazard_properties": [
+    {
+      "property_id": "inflamability",
+      "portuguese_name": "Inflamabilidade",
+      "description": "Capacidade de substância produzir fogo por fricção ou alterações químicas espontâneas",
+      "criteria": [
+        {
+          "type": "liquid_flash_point",
+          "threshold": 60,
+          "unit": "°C",
+          "condition": "Flash point < 60°C classifica como perigoso",
+          "standard": "ASTM D92 ou equivalente"
+        },
+        {
+          "type": "solid_self_ignition",
+          "description": "Sólidos capazes de produzir fogo por reação espontânea",
+          "standard": "ISO 6619 ou equivalente"
+        }
+      ]
+    },
+    {
+      "property_id": "corrosivity",
+      "portuguese_name": "Corrosividade",
+      "description": "Capacidade de corroer materiais como o aço",
+      "criteria": [
+        {
+          "type": "pH",
+          "thresholds": {
+            "lower": 2,
+            "upper": 12.5
+          },
+          "condition": "pH ≤ 2 ou pH ≥ 12.5 classifica como perigoso",
+          "standard": "ABNT NBR 10005"
+        },
+        {
+          "type": "steel_corrosion_rate",
+          "threshold": 6.35,
+          "unit": "mm/year",
+          "condition": "Taxa de corrosão do aço > 6.35 mm/year classifica como perigoso",
+          "standard": "ASTM G31"
+        }
+      ]
+    },
+    {
+      "property_id": "reactivity",
+      "portuguese_name": "Reatividade",
+      "description": "Instabilidade ou tendência de reação violenta com água ou outras substâncias",
+      "criteria": [
+        {
+          "type": "water_reaction",
+          "description": "Substâncias que reagem violentamente com água",
+          "example": "Metais alcalinos, hidretos, etc."
+        },
+        {
+          "type": "gas_generation",
+          "description": "Potencial para gerar gases, vapores ou fumos tóxicos",
+          "standard": "GHS - Globally Harmonized System"
+        }
+      ]
+    },
+    {
+      "property_id": "patogenicity",
+      "portuguese_name": "Patogenicidade",
+      "description": "Presença de micro-organismos, toxinas ou príons capazes de causar doenças",
+      "criteria": [
+        {
+          "type": "microorganism",
+          "description": "Presença de agentes patogênicos (bactérias, vírus, fungos)",
+          "standard": "ISO 10932"
+        },
+        {
+          "type": "biohazard_level",
+          "levels": [1, 2, 3, 4],
+          "description": "Classificação segundo nível de risco biológico"
+        }
+      ]
+    },
+    {
+      "property_id": "toxicity_acute",
+      "portuguese_name": "Toxicidade Aguda",
+      "description": "Efeitos tóxicos imediatos após exposição",
+      "criteria": [
+        {
+          "type": "ld50_oral",
+          "description": "Dose Letal 50% (via oral)",
+          "unit": "mg/kg",
+          "thresholds": {
+            "extremely_toxic": "≤ 5",
+            "highly_toxic": "5 - 50",
+            "moderately_toxic": "50 - 500",
+            "slightly_toxic": "500 - 5000"
+          },
+          "standard": "GHS - Categoria 1, 2 ou 3"
+        },
+        {
+          "type": "ld50_dermal",
+          "description": "Dose Letal 50% (via dérmica)",
+          "unit": "mg/kg"
+        }
+      ]
+    },
+    {
+      "property_id": "toxicity_chronic",
+      "portuguese_name": "Toxicidade Crônica",
+      "description": "Efeitos tóxicos após exposição prolongada",
+      "criteria": [
+        {
+          "type": "noael",
+          "description": "No Observed Adverse Effect Level",
+          "unit": "mg/kg/dia"
+        },
+        {
+          "type": "carcinogenicity",
+          "classification": "IARC Group 1, 2A, 2B",
+          "description": "Potencial carcinogênico"
+        },
+        {
+          "type": "mutagenicity",
+          "standard": "OECD 471-478"
+        },
+        {
+          "type": "teratogenicity",
+          "standard": "OECD 414-416"
+        }
+      ]
+    },
+    {
+      "property_id": "ecotoxicity",
+      "portuguese_name": "Ecotoxicidade",
+      "description": "Toxicidade para organismos aquáticos e terrestres",
+      "criteria": [
+        {
+          "type": "aquatic_toxicity",
+          "test_organisms": ["Daphnia magna", "Algae", "Fish"],
+          "standard": "OECD 201-203"
+        },
+        {
+          "type": "terrestrial_toxicity",
+          "test_organisms": ["Earthworms", "Plants"],
+          "standard": "OECD 207-208"
+        }
+      ]
+    }
+  ]
+}

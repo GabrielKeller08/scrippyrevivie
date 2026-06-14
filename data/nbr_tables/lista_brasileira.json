@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "source": "ABNT NBR 10004:2024 - Anexo A (Parte 2)",
+    "description": "Lista Brasileira de Resíduos",
+    "last_updated": "2024-05-16",
+    "version": "1.0"
+  },
+  "waste_codes": [
+    {
+      "code": "06 04 03",
+      "description": "Resíduos contendo hidrocarbonetos",
+      "origin": "Processos de refino de petróleo, processamento de petróleo e gás",
+      "category": "Perigoso",
+      "pops_concern": false,
+      "notes": "Resíduos oleosos de processo metalúrgico"
+    },
+    {
+      "code": "06 04 04",
+      "description": "Resíduos de dessulfuração",
+      "origin": "Processos de dessulfuração de petróleo",
+      "category": "Perigoso",
+      "pops_concern": false,
+      "notes": ""
+    },
+    {
+      "code": "10 01 01",
+      "description": "Cinzas de combustão de carvão",
+      "origin": "Produção de energia térmica",
+      "category": "Não Perigoso",
+      "pops_concern": false,
+      "notes": ""
+    },
+    {
+      "code": "12 01 09",
+      "description": "Resíduos de processos de trefilação e laminação",
+      "origin": "Processamento de metais",
+      "category": "Não Perigoso",
+      "pops_concern": false,
+      "notes": ""
+    }
+  ]
+}

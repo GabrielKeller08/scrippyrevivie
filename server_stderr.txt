@@ -1,0 +1,9 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\Gustavo\\Desktop\\ReviveAmbiental']
+[WARNING] LangChain dependencies not fully installed. Some features may be limited.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [20384] using StatReload
+[WARNING] LangChain dependencies not fully installed. Some features may be limited.
+INFO:     Started server process [20200]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[INFO] \u2705 Carregados 4 códigos de resíduos NBR

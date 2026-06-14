@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "source": "ABNT NBR 10004-2:2024",
+    "description": "Limites de Concentração de Substâncias para Classificação de Resíduos",
+    "last_updated": "2024-05-16",
+    "version": "1.0",
+    "notes": "Valores em mg/L (para lixiviado) ou mg/kg (para resíduo sólido) conforme indicado"
+  },
+  "substance_limits": [
+    {
+      "substance": "Chumbo (Pb)",
+      "cas_number": "7439-92-1",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 1,
+      "hazard_class_ii_limit": 5,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Metal pesado tóxico"
+    },
+    {
+      "substance": "Cádmio (Cd)",
+      "cas_number": "7440-43-9",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 0.5,
+      "hazard_class_ii_limit": 5,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Metal pesado - Carcinógeno"
+    },
+    {
+      "substance": "Mercúrio (Hg)",
+      "cas_number": "7439-97-6",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 0.1,
+      "hazard_class_ii_limit": 0.1,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Metal pesado altamente tóxico"
+    },
+    {
+      "substance": "Cromo Total (Cr)",
+      "cas_number": "7440-47-3",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 5,
+      "hazard_class_ii_limit": 100,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Metal pesado - Potencial carcinógeno (forma VI)"
+    },
+    {
+      "substance": "Níquel (Ni)",
+      "cas_number": "7440-02-0",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 2,
+      "hazard_class_ii_limit": 20,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Metal pesado - Alérgeno"
+    },
+    {
+      "substance": "Bário (Ba)",
+      "cas_number": "7440-39-3",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 100,
+      "hazard_class_ii_limit": 1000,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Metal - Solubilidade dependente do pH"
+    },
+    {
+      "substance": "Arsénico (As)",
+      "cas_number": "7440-38-2",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 1,
+      "hazard_class_ii_limit": 5,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Semimetal - Carcinógeno"
+    },
+    {
+      "substance": "Fluoreto (F)",
+      "cas_number": "16984-48-8",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 150,
+      "hazard_class_ii_limit": 1500,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Afeta saúde óssea"
+    },
+    {
+      "substance": "Fenol",
+      "cas_number": "108-95-2",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 0.01,
+      "hazard_class_ii_limit": 0.01,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "Orgânico tóxico - Mesmo limite para ambas classes"
+    },
+    {
+      "substance": "Benzeno",
+      "cas_number": "71-43-2",
+      "unit": "mg/L",
+      "hazard_class_i_limit": 0.005,
+      "hazard_class_ii_limit": 0.005,
+      "measurement_method": "ABNT NBR 10005 - Teste de Lixiviação",
+      "notes": "VOC - Carcinógeno"
+    }
+  ],
+  "fator_m_calculation": {
+    "description": "Fator M = Σ(Ci / Li) - Utilizado para avaliar toxicidade crônica",
+    "formula": "Fator M = C1/L1 + C2/L2 + ... + Cn/Ln",
+    "where": {
+      "Ci": "Concentração medida da substância i",
+      "Li": "Limite de concentração da substância i",
+      "threshold": "Fator M ≥ 1 indica Classe I (Perigoso)"
+    },
+    "notes": "Aplica-se quando múltiplas substâncias tóxicas estão presentes"
+  }
+}
